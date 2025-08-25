@@ -66,7 +66,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="en" className={inter.variable} suppressHydrationWarning>
       <body className="font-sans antialiased">
         <Providers>
           <PromoBar message="FREE 1-DAY SHIPPING ON ORDERS OVER NAD 800 | Up to 50% OFF Sale Items" />
